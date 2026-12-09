@@ -1,3 +1,22 @@
+# Autumn Achey – GIS Portfolio
+
+## About
+I am a master's student at the University of Arizona and the bulk of my GIS knowledge has come from this degree program. Previous to this, I got a bachelor's in geological sciences from the University of Missouri - Columbia, where I was first introduced to GIS.
+
+## Projects
+Links to course projects will be added as part of this assignment.
+
+## Skills
+- QGIS
+- PostGIS
+- HTML
+- pandas
+- GeoPandas
+
+This template is a starting point — you are encouraged to expand it, add additional sections, or restructure it entirely to better reflect your professional identity. The only requirement is that it is relevant, appropriate, and presentable to a professional audience.
+
+Commit the updated README before moving on.
+
 **Student:** Autumn Achey  
 Course: GIST 604B - Open Source GIS  
 Module 1: Open Source Infrastructure & Workflows  
